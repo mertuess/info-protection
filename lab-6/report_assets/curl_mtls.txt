@@ -1,0 +1,14 @@
+WITH CLIENT CERT
+HTTP/2 200 
+server: nginx/1.18.0 (Ubuntu)
+date: Thu, 17 Dec 2026 22:44:22 GMT
+content-type: text/html
+content-length: 198
+last-modified: Thu, 17 Dec 2026 22:26:25 GMT
+etag: "6b246191-c6"
+strict-transport-security: max-age=31536000
+
+WITHOUT CLIENT CERT
+HTTP 400
+REVOKED CLIENT CERT
+HTTP 400

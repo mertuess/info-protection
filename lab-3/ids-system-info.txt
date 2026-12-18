@@ -1,0 +1,11 @@
+This is Suricata version 6.0.4 RELEASE
+Features: NFQ PCAP_SET_BUFF AF_PACKET HAVE_PACKET_FANOUT LIBCAP_NG LIBNET1.1 HAVE_HTP_URI_NORMALIZE_HOOK PCRE_JIT HAVE_NSS HAVE_LUA HAVE_LUAJIT HAVE_LIBJANSSON TLS TLS_C11 MAGIC RUST 
+SIMD support: none
+Atomic intrinsics: 1 2 4 8 byte(s)
+IDS-Server
+active
+active
+udp   UNCONN 0      0               0.0.0.0:514       0.0.0.0:*    users:(("rsyslogd",pid=4800,fd=6))       
+udp   UNCONN 0      0                  [::]:514          [::]:*    users:(("rsyslogd",pid=4800,fd=7))       
+tcp   LISTEN 0      25              0.0.0.0:514       0.0.0.0:*    users:(("rsyslogd",pid=4800,fd=8))       
+tcp   LISTEN 0      25                 [::]:514          [::]:*    users:(("rsyslogd",pid=4800,fd=9))       

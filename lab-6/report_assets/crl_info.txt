@@ -1,0 +1,45 @@
+Certificate Revocation List (CRL):
+        Version 2 (0x1)
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C = RU, O = Lab6, CN = Lab6 Intermediate CA
+        Last Update: Dec 17 22:29:28 2026 GMT
+        Next Update: Jan 16 22:29:28 2027 GMT
+        CRL extensions:
+            X509v3 CRL Number: 
+                8193
+Revoked Certificates:
+    Serial Number: 2002
+        Revocation Date: Dec 17 22:29:28 2026 GMT
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        a6:33:6a:69:ec:90:27:8e:7d:6a:1b:92:2f:de:75:3f:9a:bf:
+        e3:4a:0f:34:86:03:1f:e3:d5:50:29:4f:bc:30:a3:e6:f9:f1:
+        ad:87:68:73:42:8b:36:69:1b:96:6f:9e:fa:b7:b5:54:6f:7f:
+        6b:82:10:b3:6c:a3:00:92:76:93:60:16:74:e8:dc:b2:52:3d:
+        3f:5b:32:a2:ec:c8:e0:fb:be:76:b5:d6:bd:1c:3a:86:3b:ac:
+        7f:63:2d:01:bf:91:37:f3:5f:ef:b4:da:ba:00:c3:63:55:3a:
+        c4:4f:e3:c6:72:44:00:ff:19:19:52:40:70:df:c9:3f:a9:24:
+        19:47:b7:e3:64:39:c3:9f:1e:f7:75:01:b4:7e:8e:0f:32:9c:
+        20:b8:c8:17:d9:02:f8:8d:e8:96:36:6c:84:05:9b:56:cb:49:
+        d0:8f:6f:60:cc:e7:82:7e:0c:b4:d9:c2:4f:48:6e:f5:de:5a:
+        ff:71:f0:44:4c:c8:09:a9:1d:7a:d5:52:1e:cd:5b:a3:8b:d4:
+        ea:1a:19:33:96:2f:e5:fb:3d:81:17:11:af:0d:70:d5:0e:0d:
+        4d:4f:61:97:20:c4:6a:31:77:3f:6c:c1:60:ac:d4:e1:f9:d1:
+        12:94:9c:c5:9a:84:70:33:08:ca:51:ab:3b:a9:0b:02:a0:f6:
+        7d:c2:b8:88:6d:8f:de:98:d7:e6:b7:ab:59:63:b7:dd:d3:23:
+        54:29:e5:9e:c5:6e:d7:f5:e5:b2:0a:31:d1:3f:47:11:6e:27:
+        87:57:69:a8:b9:1b:78:a4:c8:28:a2:11:de:d2:1d:6a:c1:d2:
+        ad:20:95:14:b7:dd:1f:2e:37:45:48:7e:c6:ae:05:f8:35:d1:
+        14:f9:82:23:10:3b:8f:49:88:31:8e:81:37:f2:58:2f:3f:0e:
+        64:05:9c:a9:37:e0:62:7e:a2:57:20:89:3f:13:11:0b:6a:10:
+        98:8d:1d:a2:e7:41:30:a3:6f:74:29:0f:3c:db:54:a3:a1:a5:
+        72:02:1d:52:bb:f8
+
+Using configuration from ca/intermediate/intermediate-openssl.cnf
+2002=Revoked (R)
+valid client:
+client.crt: OK
+revoked client:
+C = RU, O = Lab6, CN = revoked.lab6.local
+error 23 at 0 depth lookup: certificate revoked
+error revoked.crt: verification failed

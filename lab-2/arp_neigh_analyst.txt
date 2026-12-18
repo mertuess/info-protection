@@ -1,0 +1,6 @@
+192.168.20.20 dev enp0s9 lladdr 08:00:27:c2:0b:0c PERMANENT
+10.0.2.2 dev enp0s3 lladdr 52:54:00:12:35:00 STALE
+192.168.56.1 dev enp0s8 lladdr 0a:00:27:00:00:00 REACHABLE
+10.0.2.3 dev enp0s3 lladdr 52:54:00:12:35:00 STALE
+fe80::2 dev enp0s3 lladdr 52:54:00:12:35:00 router STALE
+fd17:625c:f037:2::2 dev enp0s3 lladdr 52:54:00:12:35:00 router STALE

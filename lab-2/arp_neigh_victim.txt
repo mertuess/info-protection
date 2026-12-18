@@ -1,0 +1,5 @@
+10.0.2.3 dev eth0 lladdr 52:54:00:12:35:00 STALE 
+192.168.20.10 dev eth2 lladdr 08:00:27:69:13:91 PERMANENT 
+192.168.56.1 dev eth1 lladdr 0a:00:27:00:00:00 REACHABLE 
+10.0.2.2 dev eth0 lladdr 52:54:00:12:35:00 STALE 
+fe80::2 dev eth0 lladdr 52:54:00:12:35:00 router STALE 

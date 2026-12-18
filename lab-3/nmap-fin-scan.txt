@@ -1,0 +1,17 @@
+Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-17 13:50 -0500
+Nmap scan report for 192.168.30.20
+Host is up (0.00017s latency).
+Not shown: 98 closed tcp ports (reset)
+PORT   STATE         SERVICE
+22/tcp open|filtered ssh
+80/tcp open|filtered http
+MAC Address: 08:00:27:40:F7:5F (Oracle VirtualBox virtual NIC)
+
+Nmap scan report for 192.168.30.10
+Host is up (0.00014s latency).
+Not shown: 99 closed tcp ports (reset)
+PORT   STATE         SERVICE
+22/tcp open|filtered ssh
+MAC Address: 08:00:27:69:13:91 (Oracle VirtualBox virtual NIC)
+
+Nmap done: 2 IP addresses (2 hosts up) scanned in 3.84 seconds

@@ -1,0 +1,8 @@
+Target-Server
+Server version: Apache/2.4.52 (Ubuntu)
+OpenSSH_8.9p1 Ubuntu-3ubuntu0.18, OpenSSL 3.0.2 15 Mar 2022
+Fail2Ban v0.11.2
+active
+active
+active
+active

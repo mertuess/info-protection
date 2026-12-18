@@ -1,0 +1,20 @@
+Dec 17 18:50:45 Target-Server sshd[45206]: Accepted publickey for g3m from 192.168.56.1 port 45684 ssh2: ED25519 SHA256:2yCNcNXcHVKV4ujbdJ2bVK8P87/8IcTfWZp+27iVau0
+Dec 17 18:50:45 Target-Server sshd[45206]: pam_unix(sshd:session): session opened for user g3m(uid=1000) by (uid=0)
+Dec 17 18:50:45 Target-Server systemd-logind[642]: New session 35 of user g3m.
+Dec 17 18:50:45 Target-Server sudo:      g3m : PWD=/home/g3m ; USER=root ; COMMAND=/usr/bin/fail2ban-regex /var/log/kern.log /etc/fail2ban/filter.d/webscan.conf
+Dec 17 18:50:45 Target-Server sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Dec 17 18:50:45 Target-Server sudo: pam_unix(sudo:session): session closed for user root
+Dec 17 18:50:45 Target-Server sshd[45255]: Received disconnect from 192.168.56.1 port 45684:11: disconnected by user
+Dec 17 18:50:45 Target-Server sshd[45255]: Disconnected from user g3m 192.168.56.1 port 45684
+Dec 17 18:50:45 Target-Server sshd[45206]: pam_unix(sshd:session): session closed for user g3m
+Dec 17 18:50:45 Target-Server systemd-logind[642]: Session 35 logged out. Waiting for processes to exit.
+Dec 17 18:50:45 Target-Server systemd-logind[642]: Removed session 35.
+Dec 17 18:50:48 Target-Server sshd[45258]: Accepted publickey for g3m from 192.168.56.1 port 45700 ssh2: ED25519 SHA256:2yCNcNXcHVKV4ujbdJ2bVK8P87/8IcTfWZp+27iVau0
+Dec 17 18:50:48 Target-Server sshd[45258]: pam_unix(sshd:session): session opened for user g3m(uid=1000) by (uid=0)
+Dec 17 18:50:48 Target-Server systemd-logind[642]: New session 36 of user g3m.
+Dec 17 18:50:48 Target-Server sshd[45307]: Received disconnect from 192.168.56.1 port 45700:11: disconnected by user
+Dec 17 18:50:48 Target-Server sshd[45307]: Disconnected from user g3m 192.168.56.1 port 45700
+Dec 17 18:50:48 Target-Server sshd[45258]: pam_unix(sshd:session): session closed for user g3m
+Dec 17 18:50:48 Target-Server systemd-logind[642]: Session 36 logged out. Waiting for processes to exit.
+Dec 17 18:50:48 Target-Server systemd-logind[642]: Removed session 36.
+Dec 17 18:53:41 IDS-Server sudo:      g3m : PWD=/home/g3m ; USER=root ; COMMAND=/usr/bin/grep Target-Server /var/log/auth.log

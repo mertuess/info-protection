@@ -1,0 +1,20 @@
+[DEFAULT]
+bantime = 10m
+findtime = 10m
+maxretry = 3
+
+[sshd]
+enabled = true
+port = ssh
+maxretry = 3
+findtime = 10m
+bantime = 10m
+
+[webscan]
+enabled = true
+filter = webscan
+logpath = /var/log/kern.log
+maxretry = 3
+findtime = 5m
+bantime = 10m
+action = iptables-allports[name=webscan]

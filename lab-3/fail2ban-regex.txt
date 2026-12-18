@@ -1,0 +1,28 @@
+
+Running tests
+=============
+
+Use   failregex filter file : webscan, basedir: /etc/fail2ban
+Use         log file : /var/log/kern.log
+Use         encoding : UTF-8
+
+
+Results
+=======
+
+Failregex: 5 total
+|-  #) [# of hits] regular expression
+|   1) [5] ^.*WEBSCAN:.*SRC=<HOST>.*DPT=(?:8080|8081|8443).*$
+`-
+
+Ignoreregex: 0 total
+
+Date template hits:
+|- [# of hits] date format
+|  [576] {^LN-BEG}(?:DAY )?MON Day %k:Minute:Second(?:\.Microseconds)?(?: ExYear)?
+`-
+
+Lines: 576 lines, 0 ignored, 5 matched, 571 missed
+[processed in 0.02 sec]
+
+Missed line(s): too many to print.  Use --print-all-missed to print all 571 lines

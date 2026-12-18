@@ -1,0 +1,10 @@
+15:    HOME_NET: "[192.168.30.0/24]"
+16:    #HOME_NET: "[192.168.0.0/16]"
+17:    #HOME_NET: "[10.0.0.0/8]"
+18:    #HOME_NET: "[172.16.0.0/12]"
+19:    #HOME_NET: "any"
+21:    EXTERNAL_NET: "!$HOME_NET"
+22:    #EXTERNAL_NET: "any"
+581:  - interface: enp0s9
+1872:default-rule-path: /var/lib/suricata/rules
+1876:  - /etc/suricata/rules/local.rules

@@ -1,0 +1,9 @@
+Hydra v9.9 (c) 2023 by van Hauser/THC & David Maciejak - Please do not use in military or secret service organizations, or for illegal purposes (this is non-binding, these *** ignore laws and ethics anyway).
+
+Hydra (https://github.com/vanhauser-thc/thc-hydra) starting at 2026-12-17 13:29:52
+[DATA] max 2 tasks per 1 server, overall 2 tasks, 8 login tries (l:1/p:8), ~4 tries per task
+[DATA] attacking ssh://192.168.30.20:22/
+[ATTEMPT] target 192.168.30.20 - login "user" - pass "wrong1" - 1 of 8 [child 0] (0/0)
+[ATTEMPT] target 192.168.30.20 - login "user" - pass "wrong2" - 2 of 8 [child 1] (0/0)
+[ATTEMPT] target 192.168.30.20 - login "user" - pass "wrong3" - 3 of 8 [child 1] (0/0)
+[ATTEMPT] target 192.168.30.20 - login "user" - pass "wrong4" - 4 of 8 [child 0] (0/0)

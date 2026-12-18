@@ -1,0 +1,4 @@
+algorithm	cipher	enc_time_s	dec_time_s	size_bytes
+aes128_cbc	0.01	0.01	48
+aes256_cbc	0.01	0.01	48
+chacha20	0.00	0.00	42

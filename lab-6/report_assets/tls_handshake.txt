@@ -1,0 +1,26 @@
+TLS 1.2
+4	Client Hello
+6	Server Hello, Certificate, Server Key Exchange, Certificate Request, Server Hello Done
+8	Certificate, Client Key Exchange, Certificate Verify, Change Cipher Spec, Finished
+9	Change Cipher Spec, Finished
+10	SETTINGS[0], WINDOW_UPDATE[0]
+11	Magic
+12	SETTINGS[0]
+13	SETTINGS[0]
+15	SETTINGS[0], HEADERS[1]: 200 OK
+16	DATA[1] (text/html)
+18	Alert (Level: Warning, Description: Close Notify)
+
+TLS 1.3
+4	Client Hello
+6	Server Hello, Change Cipher Spec, Encrypted Extensions, Certificate Request, Certificate, Certificate Verify, Finished
+8	Change Cipher Spec, Certificate, Certificate Verify, Finished
+9	Magic
+10	SETTINGS[0]
+11	HEADERS[1]: GET /
+12	New Session Ticket
+13	New Session Ticket
+15	SETTINGS[0], WINDOW_UPDATE[0], SETTINGS[0], HEADERS[1]: 200 OK
+16	DATA[1] (text/html)
+17	SETTINGS[0]
+18	Alert (Level: Warning, Description: Close Notify)

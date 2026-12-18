@@ -1,0 +1,41 @@
+ROOT CA
+subject=C = RU, O = Lab6, CN = Lab6 Root CA
+issuer=C = RU, O = Lab6, CN = Lab6 Root CA
+notBefore=Dec 17 22:19:46 2026 GMT
+notAfter=Dec 14 22:19:46 2036 GMT
+X509v3 Basic Constraints: critical
+    CA:TRUE, pathlen:1
+X509v3 Key Usage: critical
+    Certificate Sign, CRL Sign
+
+INTERMEDIATE CA
+subject=C = RU, O = Lab6, CN = Lab6 Intermediate CA
+issuer=C = RU, O = Lab6, CN = Lab6 Root CA
+notBefore=Dec 17 22:21:25 2026 GMT
+notAfter=Dec 16 22:21:25 2031 GMT
+X509v3 Basic Constraints: critical
+    CA:TRUE, pathlen:0
+X509v3 Key Usage: critical
+    Certificate Sign, CRL Sign
+
+SERVER
+subject=C = RU, O = Lab6, CN = server.lab6.local
+issuer=C = RU, O = Lab6, CN = Lab6 Intermediate CA
+notBefore=Dec 17 22:22:04 2026 GMT
+notAfter=Mar 21 22:22:04 2029 GMT
+X509v3 Extended Key Usage: 
+    TLS Web Server Authentication
+X509v3 Subject Alternative Name: 
+    DNS:server.lab6.local, IP Address:192.168.60.10
+
+CHAIN VERIFY
+server.crt: OK
+
+CLIENT
+subject=C = RU, O = Lab6, CN = client.lab6.local
+issuer=C = RU, O = Lab6, CN = Lab6 Intermediate CA
+notBefore=Dec 17 22:26:55 2026 GMT
+notAfter=Dec 17 22:26:55 2027 GMT
+X509v3 Extended Key Usage: 
+    TLS Web Client Authentication
+client.crt: OK

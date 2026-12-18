@@ -1,0 +1,17 @@
+Dec 17 13:42:50 linux arpwatch[43163]: Running as uid=114 gid=119
+Dec 17 13:42:50 linux arpwatch[43163]: listening on enp0s9
+Dec 17 13:42:55 linux arpwatch[43163]: new station 192.168.20.10 08:00:27:69:13:91 enp0s9
+Dec 17 13:42:55 linux arpwatch[43163]: new station 192.168.20.20 08:00:27:c2:0b:0c enp0s9
+Dec 17 13:42:55 linux arpwatch[43171]: execl: /usr/lib/sendmail: No such file or directory
+Dec 17 13:42:55 linux arpwatch[43163]: reaper: pid 43171, exit status 1
+Dec 17 13:42:55 linux arpwatch[43172]: execl: /usr/lib/sendmail: No such file or directory
+Dec 17 13:42:55 linux arpwatch[43163]: reaper: pid 43172, exit status 1
+Dec 17 13:44:10 linux arpwatch[43163]: exiting
+Dec 17 13:44:10 linux arpwatch[43311]: Running as uid=114 gid=119
+Dec 17 13:44:10 linux arpwatch[43311]: listening on enp0s9
+Dec 17 13:45:10 linux arpwatch[43311]: exiting
+Dec 17 13:45:12 linux arpwatch[43338]: Running as uid=114 gid=119
+Dec 17 13:45:12 linux arpwatch[43338]: listening on enp0s9
+Dec 17 13:45:14 linux arpwatch[43338]: new station 192.168.20.10 08:00:27:69:13:91 enp0s9
+Dec 17 13:45:15 linux arpwatch[43338]: new station 192.168.20.20 08:00:27:c2:0b:0c enp0s9
+Dec 17 14:04:03 linux arpwatch[43338]: changed ethernet address 192.168.20.20 08:00:27:69:13:91 (08:00:27:c2:0b:0c) enp0s9

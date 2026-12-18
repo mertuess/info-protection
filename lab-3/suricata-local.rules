@@ -1,0 +1,1 @@
+alert tcp any any -> $HOME_NET any (msg:"LAB3 Nmap FIN Scan"; flags:F; threshold: type both, track by_src, count 5, seconds 10; classtype:attempted-recon; sid:1000001; rev:1;)
