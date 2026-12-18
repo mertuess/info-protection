@@ -1,0 +1,5 @@
+FROM alpine:latest
+
+RUN apk add --no-cache busybox-extras
+
+CMD ["sh", "-c", "echo 'telnet stream tcp nowait root /usr/sbin/telnetd telnetd -l /bin/sh' > /etc/inetd.conf && inetd && tail -f /dev/null"]
